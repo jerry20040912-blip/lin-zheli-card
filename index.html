@@ -1,0 +1,1829 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>林哲立 Lin Zhe-Li｜化繁提調 · 個人數位名片</title>
+  <meta name="description" content="臺北醫學大學醫務管理學系｜高齡自立賦能研究 × AI 產品企劃與專案管理。擅長化解人際瓶頸並將複雜任務模組化，扮演將專業與 AI 技術轉譯給團隊的推手。" />
+
+  <!-- Open Graph / Social Share Preview (LINE, Facebook, LinkedIn, Threads) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://jerry20040912-blip.github.io/lin-zheli-card/" />
+  <meta property="og:title" content="林哲立 Lin Zhe-Li｜化繁提調 · 個人數位名片" />
+  <meta property="og:description" content="北醫醫管 × 高齡自立賦能 × AI 專案管理｜協作溝通 84 · 行動執行 72｜點擊查看完整 AI 命盤與實戰經歷。" />
+  <meta property="og:image" content="https://jerry20040912-blip.github.io/lin-zheli-card/assets/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="林哲立 Lin Zhe-Li｜化繁提調 · 個人數位名片" />
+  <meta name="twitter:description" content="北醫醫管 × 高齡自立賦能 × AI 專案管理｜將複雜任務模組化、轉譯 AI 與專業的團隊推手。" />
+  <meta name="twitter:image" content="https://jerry20040912-blip.github.io/lin-zheli-card/assets/og-card.png" />
+  <meta name="theme-color" content="#06060b" />
+
+  <style>
+    :root {
+      --bg-base: #05050a;
+      --bg-surface: rgba(13, 14, 24, 0.78);
+      --bg-card: rgba(16, 17, 30, 0.72);
+      --bg-card-hover: rgba(24, 26, 44, 0.86);
+      --text-white: #f8fafc;
+      --text-silver: #cbd5e1;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --cyan: #5eead4;
+      --sky: #38bdf8;
+      --indigo: #818cf8;
+      --purple: #a855f7;
+      --violet: #c084fc;
+      --grad-brand: linear-gradient(95deg, #5eead4 0%, #38bdf8 30%, #818cf8 65%, #a855f7 100%);
+      --grad-pill: linear-gradient(95deg, #56d8e4 0%, #689ef5 48%, #a666f7 100%);
+      --border-subtle: rgba(255, 255, 255, 0.10);
+      --border-hover: rgba(129, 140, 248, 0.42);
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --font-sans: "Noto Sans TC", "Source Han Sans TC", "PingFang TC", "Microsoft JhengHei UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: "Cascadia Mono", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+      --max-w: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-base);
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      color: var(--text-white);
+      background:
+        radial-gradient(ellipse 65% 42% at 12% 8%, rgba(79, 209, 197, 0.11) 0%, transparent 68%),
+        radial-gradient(ellipse 60% 42% at 88% 12%, rgba(168, 85, 247, 0.14) 0%, transparent 68%),
+        radial-gradient(ellipse 55% 45% at 50% 65%, rgba(99, 102, 241, 0.08) 0%, transparent 72%),
+        var(--bg-base);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Subtle cosmic dot grid overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ========== STICKY NAVIDE-STYLE NAVBAR ========== */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: rgba(5, 5, 10, 0.76);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 66px;
+      gap: 16px;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      font-size: 16px;
+    }
+
+    .nav-brand svg {
+      width: 28px;
+      height: 28px;
+      filter: drop-shadow(0 0 10px rgba(129, 140, 248, 0.4));
+    }
+
+    .nav-brand-en {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 14px;
+      color: var(--text-silver);
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* ========== BUTTONS & PILLS ========== */
+    .btn {
+      appearance: none;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 11px 22px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--grad-pill);
+      color: #080a12;
+      font-weight: 800;
+      box-shadow: 0 8px 26px rgba(114, 146, 245, 0.30), 0 1px 0 rgba(255, 255, 255, 0.42) inset;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(129, 140, 248, 0.45), 0 1px 0 rgba(255, 255, 255, 0.5) inset;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.035);
+      border-color: rgba(255, 255, 255, 0.18);
+      color: var(--text-white);
+    }
+
+    .btn-outline:hover {
+      transform: translateY(-2px);
+      border-color: rgba(129, 140, 248, 0.65);
+      background: rgba(129, 140, 248, 0.12);
+    }
+
+    .btn-sm {
+      padding: 8px 16px;
+      font-size: 13px;
+    }
+
+    /* ========== HERO SECTION ========== */
+    .hero {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.85fr;
+      align-items: center;
+      gap: 48px;
+    }
+
+    .hero-grid > *,
+    .radar-bento > *,
+    .exp-grid > *,
+    .traits-grid > *,
+    .card-showcase-box > * {
+      min-width: 0;
+    }
+
+    .eyebrow-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      max-width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-text {
+      font-family: var(--font-mono), var(--font-sans);
+      font-size: 13.5px;
+      letter-spacing: 0.08em;
+      color: #a5b4fc;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      line-height: 1.5;
+      max-width: 100%;
+    }
+
+    .caret {
+      color: var(--cyan);
+      font-weight: 800;
+    }
+
+    .eyebrow-divider {
+      margin-top: 9px;
+      width: 260px;
+      max-width: 100%;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(94, 234, 212, 0.65), rgba(168, 85, 247, 0.55), transparent);
+    }
+
+    .hero-title {
+      font-size: clamp(44px, 6.2vw, 68px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: 0.05em;
+      margin-bottom: 18px;
+    }
+
+    .hero-title .line-white {
+      display: block;
+      color: var(--text-white);
+    }
+
+    .hero-title .line-grad {
+      display: inline-block;
+      background: var(--grad-brand);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 6px 26px rgba(129, 140, 248, 0.25));
+    }
+
+    .hero-title .period {
+      color: var(--text-white);
+      margin-left: -4px;
+    }
+
+    .hero-lead {
+      font-size: 16.5px;
+      line-height: 1.82;
+      color: var(--text-silver);
+      max-width: 580px;
+      margin-bottom: 22px;
+    }
+
+    .hero-lead strong {
+      color: var(--text-white);
+      font-weight: 700;
+    }
+
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 28px;
+    }
+
+    .tag-pill {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-silver);
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      letter-spacing: 0.03em;
+    }
+
+    .tag-pill.accent {
+      color: var(--cyan);
+      background: rgba(94, 234, 212, 0.09);
+      border-color: rgba(94, 234, 212, 0.26);
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .hero-meta-note {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-meta-note span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Portrait Card (Right Hero) */
+    .portrait-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    .portrait-card {
+      position: relative;
+      width: 100%;
+      max-width: 390px;
+      border-radius: 26px;
+      padding: 10px;
+      background: linear-gradient(145deg, rgba(94, 234, 212, 0.22), rgba(129, 140, 248, 0.16) 45%, rgba(168, 85, 247, 0.24));
+      box-shadow:
+        0 30px 70px rgba(0, 0, 0, 0.65),
+        0 0 60px rgba(129, 140, 248, 0.14);
+    }
+
+    .portrait-frame {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #090a12;
+      aspect-ratio: 4 / 5;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 52% 24%;
+      display: block;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .portrait-card:hover .portrait-frame img {
+      transform: scale(1.035);
+    }
+
+    .portrait-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(5, 5, 10, 0.05) 35%, rgba(5, 5, 10, 0.88) 100%);
+      pointer-events: none;
+    }
+
+    .portrait-overlay {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(8, 9, 18, 0.76);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .portrait-overlay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .portrait-badge {
+      font-family: var(--font-mono), var(--font-sans);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--cyan);
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+
+    .portrait-score-mini {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #c4b5fd;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .portrait-quote {
+      font-size: 13px;
+      color: var(--text-silver);
+      line-height: 1.55;
+    }
+
+    /* ========== SECTION HEADERS ========== */
+    .section {
+      padding: 56px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono), var(--font-sans);
+      font-size: 12.5px;
+      color: var(--cyan);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-kicker::before {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background: var(--grad-brand);
+      border-radius: 2px;
+    }
+
+    .section-title {
+      font-size: clamp(24px, 3.2vw, 34px);
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: var(--text-white);
+    }
+
+    .section-sub {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      max-width: 520px;
+    }
+
+    /* ========== GLASS PANEL ========== */
+    .glass-panel {
+      position: relative;
+      border-radius: var(--radius-lg);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      padding: 28px;
+      transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+    }
+
+    .glass-panel:hover {
+      border-color: var(--border-hover);
+    }
+
+    /* ========== AI RADAR BENTO SECTION ========== */
+    .radar-bento {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .radar-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .radar-svg {
+      width: 100%;
+      max-width: 390px;
+      height: auto;
+      overflow: visible;
+    }
+
+    .radar-caption {
+      margin-top: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-family: var(--font-mono), var(--font-sans);
+    }
+
+    .metrics-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .metric-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .metric-item {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .metric-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .metric-name {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-white);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .metric-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(168, 85, 247, 0.16);
+      color: #d8b4fe;
+    }
+
+    .metric-val {
+      font-family: var(--font-mono);
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--cyan);
+    }
+
+    .metric-bar-track {
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+    }
+
+    .metric-bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--grad-brand);
+    }
+
+    .metric-note {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .motto-banner {
+      position: relative;
+      padding: 18px 20px 18px 24px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(94, 234, 212, 0.07) 0%, rgba(168, 85, 247, 0.11) 100%);
+      border: 1px solid rgba(168, 85, 247, 0.24);
+      overflow: hidden;
+    }
+
+    .motto-banner::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, #5eead4, #818cf8, #a855f7);
+    }
+
+    .motto-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #d8b4fe;
+      margin-bottom: 5px;
+    }
+
+    .motto-text {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-white);
+      line-height: 1.7;
+    }
+
+    /* ========== EXPERIENCE SECTION WITH FILTER TABS ========== */
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-tab {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-silver);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-tab:hover {
+      border-color: rgba(129, 140, 248, 0.5);
+      color: var(--text-white);
+    }
+
+    .filter-tab.active {
+      background: var(--grad-pill);
+      color: #090b14;
+      border-color: transparent;
+      font-weight: 800;
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .exp-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .exp-card.is-hidden {
+      display: none;
+    }
+
+    .exp-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .exp-badge {
+      font-family: var(--font-mono), var(--font-sans);
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(94, 234, 212, 0.10);
+      border: 1px solid rgba(94, 234, 212, 0.24);
+      color: var(--cyan);
+      letter-spacing: 0.05em;
+    }
+
+    .exp-badge.purple {
+      background: rgba(168, 85, 247, 0.14);
+      border-color: rgba(168, 85, 247, 0.30);
+      color: #d8b4fe;
+    }
+
+    .exp-org {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .exp-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-white);
+      line-height: 1.4;
+      margin-top: 8px;
+      margin-bottom: 8px;
+    }
+
+    .exp-desc {
+      font-size: 14px;
+      color: var(--text-silver);
+      line-height: 1.75;
+    }
+
+    .exp-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .exp-tags span {
+      font-size: 12px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    /* ========== 4 CORE TRAITS ========== */
+    .traits-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .trait-card {
+      padding: 22px;
+    }
+
+    .trait-num {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 800;
+      background: var(--grad-brand);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    .trait-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-white);
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .trait-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ========== 3D INTERACTIVE CARD SHOWCASE ========== */
+    .card-showcase-box {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .flip-stage {
+      perspective: 1600px;
+      width: 100%;
+      aspect-ratio: 5 / 3;
+      cursor: pointer;
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .flip-inner.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      overflow: hidden;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .flip-face img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .flip-face.back {
+      transform: rotateY(180deg);
+    }
+
+    .card-side-info h3 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .card-side-info p {
+      font-size: 14.5px;
+      color: var(--text-silver);
+      margin-bottom: 20px;
+      line-height: 1.75;
+    }
+
+    .card-dl-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .card-tip {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    /* ========== CONTACT / SOCIAL LINKS BAR ========== */
+    .connect-box {
+      text-align: center;
+      padding: 40px 28px;
+      background:
+        radial-gradient(ellipse 70% 80% at 50% 0%, rgba(129, 140, 248, 0.14), transparent 72%),
+        var(--bg-card);
+    }
+
+    .connect-title {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .connect-desc {
+      font-size: 15px;
+      color: var(--text-silver);
+      max-width: 560px;
+      margin: 0 auto 24px;
+    }
+
+    .connect-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 0 40px;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-inner a:hover {
+      color: var(--cyan);
+    }
+
+    /* ========== SHARE / QR MODAL ========== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(2, 3, 8, 0.78);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 24px;
+      background: #0d0e1a;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.8);
+      padding: 26px;
+      text-align: center;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-silver);
+      font-size: 18px;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+    }
+
+    .modal-title {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .modal-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .qr-box {
+      width: 216px;
+      height: 216px;
+      margin: 0 auto 16px;
+      border-radius: 18px;
+      background: #ffffff;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 36px rgba(129, 140, 248, 0.25);
+    }
+
+    .qr-box img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .qr-local-note {
+      font-size: 12px;
+      color: #fbbf24;
+      background: rgba(251, 191, 36, 0.10);
+      border: 1px solid rgba(251, 191, 36, 0.24);
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 14px;
+      line-height: 1.55;
+      display: none;
+    }
+
+    .url-input-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .url-input {
+      flex: 1;
+      min-width: 0;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-white);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      padding: 10px 12px;
+      outline: none;
+    }
+
+    .url-input:focus {
+      border-color: var(--indigo);
+    }
+
+    .modal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(15, 18, 34, 0.94);
+      border: 1px solid rgba(94, 234, 212, 0.45);
+      color: var(--text-white);
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.6);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.28s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .radar-bento,
+      .card-showcase-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 40px 0 36px;
+      }
+
+      .portrait-wrap {
+        order: -1;
+      }
+
+      .portrait-card {
+        max-width: 310px;
+      }
+
+      .traits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .exp-grid,
+      .traits-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .glass-panel {
+        padding: 22px 18px;
+      }
+
+      .hero-cta-row .btn {
+        width: 100%;
+      }
+
+      .nav-brand-en {
+        display: none;
+      }
+
+      .nav-actions {
+        gap: 6px;
+      }
+
+      .nav-actions .btn-sm {
+        padding: 7px 12px;
+        font-size: 12.5px;
+      }
+
+      .eyebrow-text {
+        font-size: 12px;
+        letter-spacing: 0.04em;
+      }
+
+      .portrait-card {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="navGradA" x1="2" y1="3" x2="34" y2="33" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5eead4" />
+              <stop offset="50%" stop-color="#60a5fa" />
+              <stop offset="100%" stop-color="#a855f7" />
+            </linearGradient>
+            <linearGradient id="navGradB" x1="34" y1="4" x2="4" y2="32" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#c084fc" />
+              <stop offset="100%" stop-color="#38bdf8" />
+            </linearGradient>
+          </defs>
+          <path d="M18 3L31 10.5V25.5L18 33L5 25.5V10.5L18 3Z" stroke="url(#navGradA)" stroke-width="2.4" fill="rgba(99,102,241,0.14)" />
+          <path d="M11.5 12.5H24.5L13 23.5H24.5" stroke="url(#navGradB)" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>林哲立</span>
+        <span class="nav-brand-en">LIN ZHE-LI</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#radar">AI 命盤</a>
+        <a href="#experience">實戰經歷</a>
+        <a href="#traits">核心特質</a>
+        <a href="#card">實體名片</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" id="navQrBtn" type="button">QR Code</button>
+        <button class="btn btn-primary btn-sm" id="navShareBtn" type="button">分享名片</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow-block">
+          <div class="eyebrow-text">
+            <span class="caret">&gt;</span>
+            <span>臺北醫學大學 醫務管理學系 · 處女座 · INNORA AI 命盤</span>
+          </div>
+          <div class="eyebrow-divider"></div>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line-white">林哲立</span>
+          <span class="line-grad">化繁提調</span><span class="period">。</span>
+        </h1>
+
+        <p class="hero-lead">
+          從偏鄉醫療、非洲史瓦帝尼跨國義診，到全台唯二引進日本 POLARIS 設備的高階自立賦能健康館——我擅長<strong>化解人際瓶頸</strong>並將<strong>複雜任務模組化</strong>，扮演將醫療專業、商業思維與 <strong>AI 技術轉譯給團隊的推手</strong>。
+        </p>
+
+        <div class="tag-cloud">
+          <span class="tag-pill accent">AI 產品企劃 / AI 專案管理</span>
+          <span class="tag-pill">高齡自立賦能與長照研究</span>
+          <span class="tag-pill">跨國醫療後勤統籌</span>
+          <span class="tag-pill">大型活動主持與團隊領導</span>
+        </div>
+
+        <div class="hero-cta-row">
+          <button class="btn btn-primary" id="heroShareBtn" type="button">
+            <span>✦ 分享我的數位名片</span>
+          </button>
+          <button class="btn btn-outline" id="heroVcardBtn" type="button">
+            <span>↓ 存入聯絡人 (.vcf)</span>
+          </button>
+          <button class="btn btn-outline" id="heroCopyBtn" type="button">
+            <span>⎘ 複製連結</span>
+          </button>
+        </div>
+
+        <div class="hero-meta-note">
+          <span>📍 Taipei, Taiwan</span>
+          <span>·</span>
+          <span>🎓 臺北醫學大學 醫務管理學系</span>
+          <span>·</span>
+          <span>⚡ 協作溝通 84 / 行動執行 72</span>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-card">
+          <div class="portrait-frame">
+            <img src="assets/avatar.jpg" alt="林哲立個人照片" />
+            <div class="portrait-gradient"></div>
+            <div class="portrait-overlay">
+              <div class="portrait-overlay-top">
+                <span class="portrait-badge">VIRGO // 化繁提調</span>
+                <span class="portrait-score-mini">COMM 84 · EXEC 72</span>
+              </div>
+              <p class="portrait-quote">
+                「所有成功的商業模式與管理技術，最終都必須建立在真實改變個案生命品質的基礎上。」
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== AI RADAR & PROFILE ========== -->
+  <section class="section" id="radar">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">INNORA · AI 命盤解析</div>
+          <h2 class="section-title">六維能力分佈與團隊定位</h2>
+        </div>
+        <p class="section-sub">
+          結合醫務管理系統邏輯與跨場域實戰淬鍊，以高協作溝通與行動執行為核心，串聯技術、商業與人的溫度。
+        </p>
+      </div>
+
+      <div class="radar-bento">
+        <!-- Left: Exact 6-Axis Radar SVG -->
+        <div class="glass-panel radar-card">
+          <svg class="radar-svg" viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="林哲立 AI 命盤六維雷達圖">
+            <defs>
+              <linearGradient id="webRadarFill" x1="80" y1="90" x2="310" y2="290" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#5eead4" stop-opacity="0.46" />
+                <stop offset="50%" stop-color="#60a5fa" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#a855f7" stop-opacity="0.48" />
+              </linearGradient>
+              <linearGradient id="webRadarStroke" x1="100" y1="80" x2="300" y2="290" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#5eead4" />
+                <stop offset="48%" stop-color="#60a5fa" />
+                <stop offset="100%" stop-color="#c084fc" />
+              </linearGradient>
+              <filter id="webGlow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+              <radialGradient id="webCenterGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24" />
+                <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <circle cx="200" cy="185" r="128" fill="url(#webCenterGlow)" />
+
+            <!-- Grid Rings -->
+            <polygon points="200,73 297,129 297,241 200,297 103,241 103,129" fill="rgba(255,255,255,0.018)" stroke="rgba(148,163,184,0.24)" stroke-width="1.2" />
+            <polygon points="200,111.08 264.02,148.04 264.02,221.96 200,258.92 135.98,221.96 135.98,148.04" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="1" stroke-dasharray="3 3" />
+            <polygon points="200,148.04 232.01,166.52 232.01,203.48 200,221.96 167.99,203.48 167.99,166.52" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="1" />
+
+            <g stroke="rgba(148,163,184,0.18)" stroke-width="1">
+              <line x1="200" y1="185" x2="200" y2="73" />
+              <line x1="200" y1="185" x2="297" y2="129" />
+              <line x1="200" y1="185" x2="297" y2="241" />
+              <line x1="200" y1="185" x2="200" y2="297" />
+              <line x1="200" y1="185" x2="103" y2="241" />
+              <line x1="200" y1="185" x2="103" y2="129" />
+            </g>
+
+            <!-- Data Polygon: [52, 60, 55, 84, 66, 72] -->
+            <polygon
+              points="200,126.76 258.20,151.40 253.35,215.80 200,279.08 135.98,221.96 130.16,144.68"
+              fill="url(#webRadarFill)"
+              stroke="url(#webRadarStroke)"
+              stroke-width="2.5"
+              stroke-linejoin="round"
+              filter="url(#webGlow)"
+            />
+
+            <circle cx="200" cy="126.76" r="4" fill="#5eead4" stroke="#07070d" stroke-width="1.5" />
+            <circle cx="258.20" cy="151.40" r="4" fill="#60a5fa" stroke="#07070d" stroke-width="1.5" />
+            <circle cx="253.35" cy="215.80" r="4" fill="#818cf8" stroke="#07070d" stroke-width="1.5" />
+            <circle cx="200" cy="279.08" r="10" fill="rgba(168,85,247,0.28)" />
+            <circle cx="200" cy="279.08" r="5" fill="#c084fc" stroke="#f8fafc" stroke-width="1.6" />
+            <circle cx="135.98" cy="221.96" r="4" fill="#818cf8" stroke="#07070d" stroke-width="1.5" />
+            <circle cx="130.16" cy="144.68" r="8" fill="rgba(94,234,212,0.22)" />
+            <circle cx="130.16" cy="144.68" r="4.5" fill="#5eead4" stroke="#f8fafc" stroke-width="1.4" />
+
+            <g font-family="Noto Sans TC, Source Han Sans TC, Microsoft JhengHei UI, sans-serif">
+              <text x="200" y="38" text-anchor="middle" fill="#cbd5e1" font-size="13" font-weight="600">探索動機</text>
+              <text x="200" y="57" text-anchor="middle" fill="#94a3b8" font-size="14.5" font-weight="700" font-family="Cascadia Mono, Consolas, monospace">52</text>
+
+              <text x="313" y="122" text-anchor="start" fill="#cbd5e1" font-size="13" font-weight="600">技術底子</text>
+              <text x="313" y="141" text-anchor="start" fill="#93c5fd" font-size="14.5" font-weight="700" font-family="Cascadia Mono, Consolas, monospace">60</text>
+
+              <text x="313" y="242" text-anchor="start" fill="#cbd5e1" font-size="13" font-weight="600">學習敏捷</text>
+              <text x="313" y="261" text-anchor="start" fill="#94a3b8" font-size="14.5" font-weight="700" font-family="Cascadia Mono, Consolas, monospace">55</text>
+
+              <text x="200" y="325" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="800">協作溝通</text>
+              <text x="200" y="347" text-anchor="middle" fill="#c084fc" font-size="17" font-weight="800" font-family="Cascadia Mono, Consolas, monospace">84</text>
+
+              <text x="87" y="242" text-anchor="end" fill="#cbd5e1" font-size="13" font-weight="600">商業嗅覺</text>
+              <text x="87" y="261" text-anchor="end" fill="#a5b4fc" font-size="14.5" font-weight="700" font-family="Cascadia Mono, Consolas, monospace">66</text>
+
+              <text x="87" y="122" text-anchor="end" fill="#f8fafc" font-size="13.5" font-weight="700">行動執行</text>
+              <text x="87" y="141" text-anchor="end" fill="#5eead4" font-size="15.5" font-weight="800" font-family="Cascadia Mono, Consolas, monospace">72</text>
+            </g>
+          </svg>
+          <div class="radar-caption">來源：INNORA · AI 命盤（sifang.404table.com/quiz）</div>
+        </div>
+
+        <!-- Right: Score Breakdown & Motto -->
+        <div class="glass-panel metrics-col">
+          <div class="metric-list">
+            <div class="metric-item">
+              <div class="metric-row">
+                <span class="metric-name">協作溝通 <span class="metric-tag">核心強項</span></span>
+                <span class="metric-val">84</span>
+              </div>
+              <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 84%;"></div></div>
+              <div class="metric-note">跨專業語境切換、數十場大型營隊主持控場，擅長化解人際瓶頸。</div>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-row">
+                <span class="metric-name">行動執行 <span class="metric-tag">TOP 2</span></span>
+                <span class="metric-val">72</span>
+              </div>
+              <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 72%;"></div></div>
+              <div class="metric-note">澎湖百人醫療隊家訪統籌、史瓦帝尼跨國後勤物資與高壓應變。</div>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-row">
+                <span class="metric-name">商業嗅覺</span>
+                <span class="metric-val">66</span>
+              </div>
+              <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 66%;"></div></div>
+              <div class="metric-note">高階銀髮自費市場 BMC 商業模式設計、定價與防流失機制研究。</div>
+            </div>
+
+            <div class="metric-item">
+              <div class="metric-row">
+                <span class="metric-name">技術底子 · 學習敏捷 · 探索動機</span>
+                <span class="metric-val">60 / 55 / 52</span>
+              </div>
+              <div class="metric-bar-track"><div class="metric-bar-fill" style="width: 60%;"></div></div>
+              <div class="metric-note">電子門牌家訪地圖、生理復能數據分析、AI 工具流程化指揮與跨國公衛視野。</div>
+            </div>
+          </div>
+
+          <div class="motto-banner">
+            <div class="motto-kicker">✦ 處女座 · 吉言</div>
+            <p class="motto-text">
+              「處女座的完美主義若用在指揮 AI 幫你幹活，<br />那叫偷懶有道、大吉大利！」
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE & PORTFOLIO ========== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">EXPERIENCE // 實戰歷練</div>
+          <h2 class="section-title">從社會關懷到產業實戰</h2>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="篩選實戰經歷">
+          <button class="filter-tab active" data-filter="all" type="button">全部經歷</button>
+          <button class="filter-tab" data-filter="healthcare" type="button">高齡與醫管</button>
+          <button class="filter-tab" data-filter="service" type="button">公益與國際</button>
+          <button class="filter-tab" data-filter="leadership" type="button">領導與主持</button>
+        </div>
+      </div>
+
+      <div class="exp-grid">
+        <!-- 1. POLARIS / TMU Health -->
+        <article class="glass-panel exp-card" data-cats="healthcare">
+          <div>
+            <div class="exp-top">
+              <span class="exp-badge">高齡自費復能 × 商業研究</span>
+              <span class="exp-org">北醫大健康股份有限公司</span>
+            </div>
+            <h3 class="exp-title">自立復能健康館實習 ＆ 日本 POLARIS 商業模式研究</h3>
+            <p class="exp-desc">
+              深入全台唯二引進日本 POLARIS 自立支援復能設備的內湖自費健康館，參與現場營運與三個月客觀生理數據（TUG、起立蹲下等）追蹤。主導撰寫《日本 POLARIS 自立賦能模式在台營運轉型研究》，結合商業模式畫布（BMC）與行為定價策略，剖析「免費試用轉單次 2400 元付費」之服務遵從度與轉換痛點。
+            </p>
+          </div>
+          <div class="exp-tags">
+            <span>#POLARIS自立支援</span>
+            <span>#BMC商業模式</span>
+            <span>#生理數據分析</span>
+            <span>#TMU醫管實習</span>
+          </div>
+        </article>
+
+        <!-- 2. Penghu & Tianrenju -->
+        <article class="glass-panel exp-card" data-cats="service leadership healthcare">
+          <div>
+            <div class="exp-top">
+              <span class="exp-badge purple">百人統籌 × 偏鄉長照個管</span>
+              <span class="exp-org">北醫楓杏醫學青年服務團</span>
+            </div>
+            <h3 class="exp-title">澎湖醫療隊家訪組長 ＆ 天人菊計畫長期個管統籌</h3>
+            <p class="exp-desc">
+              擔任澎湖醫療隊家訪組組長與國小育樂營分隊長，運用電子門牌系統自製數位家訪地圖並建立系統化醫材盤點表，帶領百人團隊執行全澎湖地毯式訪視與老人中心衛教講座。更統籌「天人菊計畫」，每兩個月跨海追蹤高齡弱勢個案生理與用藥狀況，將醫管個案管理（Case Management）真正落實於偏鄉。
+            </p>
+          </div>
+          <div class="exp-tags">
+            <span>#百人團隊調度</span>
+            <span>#個案管理</span>
+            <span>#數位家訪地圖</span>
+            <span>#天人菊計畫</span>
+          </div>
+        </article>
+
+        <!-- 3. Eswatini -->
+        <article class="glass-panel exp-card" data-cats="service leadership">
+          <div>
+            <div class="exp-top">
+              <span class="exp-badge">跨國公衛 × 後勤與危機應變</span>
+              <span class="exp-org">楓杏海外史瓦帝尼醫療服務隊</span>
+            </div>
+            <h3 class="exp-title">史瓦帝尼王國海外義診｜生活物資長與英文衛教志工</h3>
+            <p class="exp-desc">
+              遠赴非洲史瓦帝尼王國擔任生活物資長，在資源高度匱乏環境下精準控管預算與每日團隊後勤，面對荒野爆胎等突發狀況冷靜穩盤決策。於現場擔任口腔塗氟義診關主、社福中心英文衛教與急救課程授課，並受邀參訪史瓦帝尼大使館進行國際交流。
+            </p>
+          </div>
+          <div class="exp-tags">
+            <span>#國際公衛</span>
+            <span>#後勤預算統籌</span>
+            <span>#跨文化溝通</span>
+            <span>#高壓危機處理</span>
+          </div>
+        </article>
+
+        <!-- 4. Leadership + Wanfang -->
+        <article class="glass-panel exp-card" data-cats="leadership healthcare">
+          <div>
+            <div class="exp-top">
+              <span class="exp-badge purple">雙視角醫管 × 舞台控場</span>
+              <span class="exp-org">萬芳醫院見習 ＆ 兩屆幹訓總召</span>
+            </div>
+            <h3 class="exp-title">萬芳醫院長照 2.0 ABC 見習 ＆ 數十場大型營隊總主持</h3>
+            <p class="exp-desc">
+              於萬芳醫院社區醫學部完整見習長照 2.0 A 單位（個管中心）、B 單位（居家服務）與 C 單位（萬隆服務站）跨單位協作，串聯公費長照與自費高齡市場全景。同時累積兩屆幹訓總召與數十場大型活動總主持經驗（含劇本撰寫、火舞特技與教案展演），具備強大台前感染力與團隊凝聚力。
+            </p>
+          </div>
+          <div class="exp-tags">
+            <span>#長照2.0_ABC</span>
+            <span>#幹訓總召</span>
+            <span>#舞台主持控場</span>
+            <span>#火舞特技</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CORE TRAITS ========== -->
+  <section class="section" id="traits">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">CORE TRAITS // 經理人特質</div>
+          <h2 class="section-title">推動每次專案落地的四個底層邏輯</h2>
+        </div>
+      </div>
+
+      <div class="traits-grid">
+        <div class="glass-panel trait-card">
+          <span class="trait-num">01 // GROWTH</span>
+          <h3 class="trait-title">誠實覺察與成長型思維</h3>
+          <p class="trait-desc">面對跨領域專業門檻不逃避、不掩飾，能將「專業焦慮」快速轉化為系統化學習與實戰進化的動能。</p>
+        </div>
+
+        <div class="glass-panel trait-card">
+          <span class="trait-num">02 // INSIGHT</span>
+          <h3 class="trait-title">結構邏輯與人性溫度</h3>
+          <p class="trait-desc">既能用醫管與商業結構剖析城鄉資源落差與付費痛點，也始終緊抓「真實改善生命品質」的核心價值。</p>
+        </div>
+
+        <div class="glass-panel trait-card">
+          <span class="trait-num">03 // RESILIENCE</span>
+          <h3 class="trait-title">高壓韌性與冷靜決策</h3>
+          <p class="trait-desc">從非洲荒野突發危機到百人團隊物流調度，越在混亂與不確定性中，越能迅速盤點資源並果斷穩盤。</p>
+        </div>
+
+        <div class="glass-panel trait-card">
+          <span class="trait-num">04 // EMPATHY</span>
+          <h3 class="trait-title">跨界轉譯與同理共融</h3>
+          <p class="trait-desc">能與偏鄉長輩、醫護專業、自費市場家屬及 AI 技術團隊無縫切換語境，扮演最值得信賴的溝通橋樑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== INTERACTIVE 3D PHYSICAL CARD PREVIEW ========== -->
+  <section class="section" id="card">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">DIGITAL &amp; PRINT CARD // 實體感雙面名片</div>
+          <h2 class="section-title">互動翻轉名片與檔案下載</h2>
+        </div>
+      </div>
+
+      <div class="glass-panel card-showcase-box">
+        <div class="flip-stage" id="flipStage" title="點擊翻轉正反面">
+          <div class="flip-inner" id="flipInner">
+            <div class="flip-face front">
+              <img src="assets/card-front.png" alt="林哲立名片正面" />
+            </div>
+            <div class="flip-face back">
+              <img src="assets/card-back.png" alt="林哲立名片背面 AI 命盤" />
+            </div>
+          </div>
+        </div>
+
+        <div class="card-side-info">
+          <h3>點擊名片即可 3D 翻轉預覽</h3>
+          <p>
+            這張 90×54mm 標準比例雙面名片可直接存成高解析度圖片分享給合作夥伴，或點擊下方一鍵下載通訊錄（vCard），直接匯入手機聯絡人。
+          </p>
+          <div class="card-dl-actions">
+            <button class="btn btn-primary btn-sm" id="btnFlipCard" type="button">↻ 翻轉正 / 背面</button>
+            <a class="btn btn-outline btn-sm" href="assets/card-front.png" download="林哲立-名片正面.png">↓ 下載正面 PNG</a>
+            <a class="btn btn-outline btn-sm" href="assets/card-back.png" download="林哲立-名片背面.png">↓ 下載背面 PNG</a>
+          </div>
+          <p class="card-tip">提示：手機開啟此網頁時，也可直接按右上角「分享名片」透過 LINE / AirDrop 傳送。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONNECT / SHARE CTA ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="glass-panel connect-box">
+        <h2 class="connect-title">認識林哲立，一起把複雜的事情化繁提調</h2>
+        <p class="connect-desc">
+          歡迎針對高齡自立賦能、醫務管理創新、AI 產品企劃與專案協作、或活動主持合作與我交流！
+        </p>
+        <div class="connect-buttons" id="connectButtons">
+          <button class="btn btn-primary" id="footerShareBtn" type="button">✦ 分享這張名片</button>
+          <button class="btn btn-outline" id="footerQrBtn" type="button">▣ 顯示掃碼 QR Code</button>
+          <button class="btn btn-outline" id="footerVcardBtn" type="button">↓ 下載聯絡人 (.vcf)</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 林哲立 Lin Zhe-Li · 化繁提調</div>
+      <div>臺北醫學大學 醫務管理學系 · <a href="https://sifang.404table.com/quiz" target="_blank" rel="noopener noreferrer">INNORA AI 命盤</a></div>
+    </div>
+  </footer>
+
+  <!-- ========== SHARE / QR CODE MODAL ========== -->
+  <div class="modal-backdrop" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" type="button" aria-label="關閉">×</button>
+      <h3 class="modal-title" id="modalTitle">分享林哲立的數位名片</h3>
+      <p class="modal-sub">讓對方掃描 QR Code，或直接複製網址傳送到 LINE / 社群</p>
+
+      <div class="qr-box" id="qrBox">
+        <img id="qrImage" alt="個人名片 QR Code" />
+      </div>
+
+      <div class="qr-local-note" id="qrLocalNote">
+        目前為本機預覽（file://）。將此網頁發佈到 GitHub Pages 後，QR Code 會自動對應你的公開網址，你也可以先在下方輸入公開網址測試。
+      </div>
+
+      <div class="url-input-row">
+        <input class="url-input" id="shareUrlInput" type="text" aria-label="分享網址" />
+        <button class="btn btn-outline btn-sm" id="modalCopyBtn" type="button">複製</button>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary btn-sm" id="modalNativeShareBtn" type="button">手機一鍵分享</button>
+        <button class="btn btn-outline btn-sm" id="modalVcardBtn" type="button">下載 .vcf 名片</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /**
+     * ============================================================
+     * 個人聯絡設定區（之後只要填入你的 Email / LINE / IG / LinkedIn，
+     * 網頁底部的聯絡按鈕與 vCard 通訊錄檔會自動啟用！）
+     * ============================================================
+     */
+    const PROFILE = {
+      nameZh: "林哲立",
+      nameEn: "Zhe-Li Lin",
+      title: "AI 產品企劃 / AI 專案管理 · 臺北醫學大學醫務管理學系",
+      org: "臺北醫學大學 醫務管理學系",
+      note: "化繁提調（處女座）｜協作溝通 84 · 行動執行 72｜高齡自立賦能研究 × 跨國醫療後勤統籌 × AI 技術轉譯推手",
+      email: "",      // 例如："yourname@gmail.com"
+      phone: "",      // 例如："+886-912-345-678"
+      linkedin: "",   // 例如："https://linkedin.com/in/your-id"
+      github: "",     // 例如："https://github.com/your-id"
+      instagram: "",  // 例如："https://instagram.com/your-id"
+      line: ""        // 例如："https://line.me/ti/p/your-id"
+    };
+
+    (function () {
+      const toast = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+      }
+
+      // Dynamically append optional social/contact buttons if configured in PROFILE
+      const connectButtons = document.getElementById("connectButtons");
+      const socialLinks = [
+        { key: "email", label: "✉ Email 聯繫", href: (v) => `mailto:${v}` },
+        { key: "linkedin", label: "in LinkedIn", href: (v) => v },
+        { key: "github", label: "⌘ GitHub", href: (v) => v },
+        { key: "instagram", label: "◎ Instagram", href: (v) => v },
+        { key: "line", label: "💬 LINE 聯絡", href: (v) => v }
+      ];
+      socialLinks.forEach(({ key, label, href }) => {
+        if (!PROFILE[key]) return;
+        const a = document.createElement("a");
+        a.className = "btn btn-outline";
+        a.href = href(PROFILE[key]);
+        if (key !== "email") {
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+        }
+        a.textContent = label;
+        connectButtons.appendChild(a);
+      });
+
+      // Experience category filters
+      const filterTabs = document.querySelectorAll(".filter-tab");
+      const expCards = document.querySelectorAll(".exp-card");
+      filterTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          filterTabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          const filter = tab.dataset.filter;
+          expCards.forEach((card) => {
+            const cats = (card.dataset.cats || "").split(" ");
+            const visible = filter === "all" || cats.includes(filter);
+            card.classList.toggle("is-hidden", !visible);
+          });
+        });
+      });
+
+      // 3D Physical Card Flip
+      const flipStage = document.getElementById("flipStage");
+      const flipInner = document.getElementById("flipInner");
+      const btnFlipCard = document.getElementById("btnFlipCard");
+      function toggleCardFlip() {
+        flipInner.classList.toggle("flipped");
+      }
+      flipStage.addEventListener("click", toggleCardFlip);
+      btnFlipCard.addEventListener("click", toggleCardFlip);
+
+      // vCard (.vcf) Generator & Download
+      function downloadVCard() {
+        const isPublicUrl = window.location.protocol.startsWith("http");
+        const lines = [
+          "BEGIN:VCARD",
+          "VERSION:3.0",
+          `FN:${PROFILE.nameZh} (${PROFILE.nameEn})`,
+          `N:林;哲立;;;`,
+          `ORG:${PROFILE.org}`,
+          `TITLE:${PROFILE.title}`,
+          PROFILE.email ? `EMAIL;TYPE=INTERNET:${PROFILE.email}` : "",
+          PROFILE.phone ? `TEL;TYPE=CELL:${PROFILE.phone}` : "",
+          isPublicUrl ? `URL:${window.location.href}` : "",
+          `NOTE:${PROFILE.note}`,
+          "END:VCARD"
+        ].filter(Boolean);
+
+        const blob = new Blob([lines.join("\r\n")], { type: "text/vcard;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "林哲立_LinZheli.vcf";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast("已下載聯絡人名片檔（林哲立_LinZheli.vcf）");
+      }
+
+      // Share & QR Code Modal Logic
+      const shareModal = document.getElementById("shareModal");
+      const modalClose = document.getElementById("modalClose");
+      const shareUrlInput = document.getElementById("shareUrlInput");
+      const qrImage = document.getElementById("qrImage");
+      const qrLocalNote = document.getElementById("qrLocalNote");
+
+      function updateQrCode(targetUrl) {
+        const cleanUrl = (targetUrl || "").trim() || "https://github.com";
+        qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=240x240&margin=6&color=090b14&bgcolor=ffffff&data=${encodeURIComponent(cleanUrl)}`;
+      }
+
+      function openShareModal() {
+        const isHttp = window.location.protocol.startsWith("http");
+        const currentUrl = isHttp ? window.location.href : "https://jerry20040912-blip.github.io/lin-zheli-card/";
+        shareUrlInput.value = currentUrl;
+        qrLocalNote.style.display = isHttp ? "none" : "block";
+        updateQrCode(currentUrl);
+        shareModal.classList.add("open");
+      }
+
+      function closeShareModal() {
+        shareModal.classList.remove("open");
+      }
+
+      shareUrlInput.addEventListener("input", () => {
+        updateQrCode(shareUrlInput.value);
+      });
+
+      async function copyShareLink(customText) {
+        const isHttp = window.location.protocol.startsWith("http");
+        const text = customText || (isHttp ? window.location.href : shareUrlInput.value || window.location.href);
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast("已複製名片連結！");
+        } catch {
+          shareUrlInput.select();
+          document.execCommand("copy");
+          showToast("已複製名片連結！");
+        }
+      }
+
+      async function triggerShare() {
+        const isHttp = window.location.protocol.startsWith("http");
+        if (navigator.share && isHttp) {
+          try {
+            await navigator.share({
+              title: "林哲立 Lin Zhe-Li｜化繁提調 · 個人數位名片",
+              text: "臺北醫學大學醫務管理學系｜高齡自立賦能 × AI 產品企劃與專案管理",
+              url: window.location.href
+            });
+            return;
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+          }
+        }
+        openShareModal();
+      }
+
+      // Bind all buttons
+      document.getElementById("navShareBtn").addEventListener("click", triggerShare);
+      document.getElementById("heroShareBtn").addEventListener("click", triggerShare);
+      document.getElementById("footerShareBtn").addEventListener("click", triggerShare);
+
+      document.getElementById("navQrBtn").addEventListener("click", openShareModal);
+      document.getElementById("footerQrBtn").addEventListener("click", openShareModal);
+
+      document.getElementById("heroVcardBtn").addEventListener("click", downloadVCard);
+      document.getElementById("footerVcardBtn").addEventListener("click", downloadVCard);
+      document.getElementById("modalVcardBtn").addEventListener("click", downloadVCard);
+
+      document.getElementById("heroCopyBtn").addEventListener("click", () => copyShareLink());
+      document.getElementById("modalCopyBtn").addEventListener("click", () => copyShareLink(shareUrlInput.value));
+      document.getElementById("modalNativeShareBtn").addEventListener("click", () => {
+        if (navigator.share && shareUrlInput.value.startsWith("http")) {
+          navigator.share({
+            title: "林哲立 Lin Zhe-Li｜化繁提調 · 個人數位名片",
+            url: shareUrlInput.value
+          }).catch(() => {});
+        } else {
+          copyShareLink(shareUrlInput.value);
+        }
+      });
+
+      modalClose.addEventListener("click", closeShareModal);
+      shareModal.addEventListener("click", (e) => {
+        if (e.target === shareModal) closeShareModal();
+      });
+      window.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeShareModal();
+      });
+    })();
+  </script>
+</body>
+</html>
